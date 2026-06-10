@@ -1,0 +1,16 @@
+# 보안: 인증 정보는 절대 커밋하지 않는다
+.env
+
+# 다운로드된 사내 파일은 커밋 금지
+downloads/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store

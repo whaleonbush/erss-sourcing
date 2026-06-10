@@ -1,0 +1,5 @@
+httpx>=0.27
+python-dotenv>=1.0
+streamlit>=1.35
+# 사내 LLM이 OpenAI 호환 API일 경우 사용. 아니면 제거하고 erss_agent/agent.py의 _call_llm() 교체
+openai>=1.30
